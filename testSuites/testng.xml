@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite">
+
+	<listeners>
+		<listener class-name="rahulshettyacademy.TestComponents.Listeners" />
+	</listeners>
+	<test thread-count="5" name="Submit Order Test">
+		<classes>
+			<class name="rahulshettyacademy.tests.SubmitOrderTest" />
+		</classes>
+	</test>
+	<test thread-count="5" name="Error Validations Test">
+		<classes>
+			<class name="rahulshettyacademy.tests.ErrorValidations" />
+		</classes>
+	</test>
+
+</suite>
+<!-- Maven Terminal commands 1.mvn test -PRegression, 
+							2.mvn test -PRegression -Dbrowser=firefox
+							3.mvn test -PRegression -Dbrowser=edge
+							jenkin password-4c68e51cd3d7421cbaf6fc04d1f476c8
+							-->
