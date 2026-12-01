@@ -20,6 +20,7 @@ import rahulshettyacademy.pageobjects.LandingPage;
 public class StandAloneTest {
 
 	public static void main(String[] args) {
+		//new comments are added 
 		String productname = "ZARA COAT 3";
 		WebDriverManager.chromedriver().setup();
 		WebDriver driver = new ChromeDriver();
